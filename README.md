@@ -104,6 +104,32 @@ Para que funcione correctamente, el archivo debe cumplir lo siguiente:
 7. Para abrir un modelo que ya guardaste antes, usa **Cargar modelo**.
 8. Para hacer una predicción, rellena los campos numéricos de entrada y pulsa **Realizar predicción**.
 
+## Capturas de la aplicación
+
+Ventana principal al arrancar la aplicación:
+
+![Ventana principal](docs/img/01_ventana_principal.png)
+
+Dataset cargado y mostrado en la tabla:
+
+![Datos cargados](docs/img/02_datos_cargados.png)
+
+Selección de las columnas de entrada y de salida:
+
+![Selección de columnas](docs/img/03_seleccion_columnas.png)
+
+Separación en entrenamiento y test con el porcentaje y la semilla:
+
+![Separación de datos y semilla](docs/img/04_separacion_semilla.png)
+
+Creación del modelo, con la fórmula, las métricas y el gráfico:
+
+![Creación del modelo](docs/img/05_creacion_modelo.png)
+
+Predicción con valores nuevos:
+
+![Predicción](docs/img/06_prediccion.png)
+
 ## Limitaciones conocidas
 
 - Solo soporta modelos de regresión lineal (simple o múltiple).
